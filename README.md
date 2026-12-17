@@ -1,48 +1,27 @@
-<img src="https://raw.githubusercontent.com/BEPb/BEPb/5c63fa170d1cbbb0b1974f05a3dbe6aca3f5b7f3/assets/Bottom_up.svg" width="100%" />
-<h1 align="center">Hi 👋, I'm Chais Robinson</h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ChaisRobinson&label=Profile%20views&color=0e75b6&style=flat" alt="ChaisRobinson" /> </p>
+# Chais Robinson
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ChaisRobinson&theme=dracula" alt="ChaisRobinson" /></a> </p>
+**IT infrastructure and software development · Pittsburgh, PA**
 
-- 🔭 I’m currently working on: **Per Scholas software engineering training.**
-- 👯 I’m looking to collaborate on: **Open source projects that focus on social good, particularly those that leverage technology to improve accessibility and inclusivity.**
-- 🤝 I’m looking for help with: **Understanding and implementing complex data structures and algorithms in my projects. If you're a wizard in these areas, I'd love to connect!**
-- 🌱 I’m currently learning: **The MERN stack application.**
-- 💬 Ask me about: **My past projects on building interactive front-ends and scalable back-end systems. Also, feel free to ask about my journey transitioning from a hobbyist to a professional developer.**
-- 📫 How to reach me: **chais5robinson@gmail.com**
-- ⚡ Fun fact: **I love to participate in hackathons and Overwatch 2 tournaments. **
+I’ve wired a five-room office, troubleshot switch connections and helped set up a Debian phone server running FreePBX and Asterisk. I also support Windows and Mac users and write PowerShell scripts for workstation setup.
 
-<div> <a href="https://www.linkedin.com/in/CHAIS ROBINSON" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-<a href="https://github.com/ChaisRobinson" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a>
-<a href = "mailto:chais5robinson@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-</div><h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/CHAIS ROBINSON" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/linked-in-alt.svg" alt="CHAIS ROBINSON" height="30" width="40" /></a></p>
+## Projects you can try
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Languages/java-original.svg" alt="Java" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Languages/javascript-original.svg" alt="Javascript" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Languages/typescript-original.svg" alt="Typescript" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Frontend/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Frontend/react-original-wordmark.svg" alt="React" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Frontend/html5-original-wordmark.svg" alt="HTML" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Frontend/css3-original-wordmark.svg" alt="Css" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Backend/nodejs-original-wordmark.svg" alt="NodeJs" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Backend/express-original-wordmark.svg" alt="Express" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Database/mysql-original-wordmark.svg" alt="Mysql" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Database/oracle-original.svg" alt="Oracle" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Database/mongodb-original-wordmark.svg" alt="Mongodb" width="40" height="40"/>
-<img src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Skills/Software/getpostman-icon.svg" alt="Postman" width="40" height="40"/>
-</p>
+### [PoE switch planner](https://chaisrobinson.github.io/poe-switch-planner/)
 
-<h3 align="left">Stars</h3>
-<img align="left" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChaisRobinson&layout=compact&theme=dracula" alt=ChaisRobinson />
+The sample office has six open ports but only 17 W left before the switch reaches its power reserve. Add a 22 W access point to port 06 to see the warning. You can also save a plan and print a patch schedule.
 
-<p>&nbsp;<img align="center" height="180em" src="https://github-readme-stats.vercel.app/api?username=ChaisRobinson&show_icons=true&locale=en&theme=dracula" alt="ChaisRobinson" /></p>
+[Open the planner](https://chaisrobinson.github.io/poe-switch-planner/) · [JavaScript source and tests](https://github.com/ChaisRobinson/poe-switch-planner)
 
-<p><img align="center" height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=ChaisRobinson&theme=dracula" alt="ChaisRobinson" /></p>
+### [Workstation Check](https://github.com/ChaisRobinson/workstation-check)
 
+A read-only PowerShell tool for a Windows support call. It checks storage, memory, uptime and restart flags, then gives you a short summary to paste into a ticket. Run `.\Get-WorkstationCheck.ps1 -Demo` to try it with fictional readings.
 
+### [Cat café capstone](https://github.com/ChaisRobinson/Capstone)
 
-<img src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg" />
+I built a cat café website with React during my software engineering training at Per Scholas. Visitors can browse the menu, meet the cats and save favorite photos from TheCatAPI. The site also includes a blog editor.
+
+## What I’m looking for
+
+I’m interested in infrastructure, technical support and automation roles in the Pittsburgh area or remote.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/chais-robinson-4837572a0/)
