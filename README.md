@@ -1,27 +1,25 @@
-# Chais Robinson
+![Chais Robinson — IT infrastructure, support and automation in Pittsburgh](pittsburgh.svg)
 
-**IT infrastructure and software development · Pittsburgh, PA**
+I manage IT for a property management company in Pittsburgh and work on network and telecom installations at ARM Security Systems. I support Windows and Mac users, from setting up accounts and shared drives to tracking down connection problems.
 
-I’ve wired a five-room office, troubleshot switch connections and helped set up a Debian phone server running FreePBX and Asterisk. I also support Windows and Mac users and write PowerShell scripts for workstation setup.
+I wired a five-room office and helped set up a Debian phone server running FreePBX and Asterisk. Two questions from that kind of work led me to build these tools.
 
-## Projects you can try
+### Can this switch power another access point?
 
-### [PoE switch planner](https://chaisrobinson.github.io/poe-switch-planner/)
+[**Try the PoE switch planner**](https://chaisrobinson.github.io/poe-switch-planner/) · [JavaScript source and tests](https://github.com/ChaisRobinson/poe-switch-planner)
 
-The sample office has six open ports but only 17 W left before the switch reaches its power reserve. Add a 22 W access point to port 06 to see the warning. You can also save a plan and print a patch schedule.
+The example switch has six open ports and just 17 W left before it reaches its planned reserve. Add a 22 W access point to port 06 to see what changes. The planner also prints a patch schedule.
 
-[Open the planner](https://chaisrobinson.github.io/poe-switch-planner/) · [JavaScript source and tests](https://github.com/ChaisRobinson/poe-switch-planner)
+### What should go in the first support ticket?
 
-### [Workstation Check](https://github.com/ChaisRobinson/workstation-check)
+[**Workstation Check**](https://github.com/ChaisRobinson/workstation-check) · PowerShell
 
-A read-only PowerShell tool for a Windows support call. It checks storage, memory, uptime and restart flags, then gives you a short summary to paste into a ticket. Run `.\Get-WorkstationCheck.ps1 -Demo` to try it with fictional readings.
+This read-only tool summarizes free disk space, memory, uptime and pending restarts. Run `.\Get-WorkstationCheck.ps1 -Demo` to see a ticket with fictional readings and suggested next steps.
 
-### [Cat café capstone](https://github.com/ChaisRobinson/Capstone)
+### More about me
 
-I built a cat café website with React during my software engineering training at Per Scholas. Visitors can browse the menu, meet the cats and save favorite photos from TheCatAPI. The site also includes a blog editor.
+I studied software engineering at Per Scholas. My [React cat café project](https://github.com/ChaisRobinson/Capstone) uses TheCatAPI for a photo gallery and includes a blog editor.
 
-## What I’m looking for
+I'm interested in **remote technical support, network operations and systems administration**, especially roles where I can solve problems through tickets, document fixes and automate routine setup. I'm also open to opportunities in Pittsburgh.
 
-I’m interested in infrastructure, technical support and automation roles in the Pittsburgh area or remote.
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/chais-robinson-4837572a0/)
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/chais-robinson-4837572a0/)
